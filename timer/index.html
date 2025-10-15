@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>timer</title>
+    <link rel="stylesheet" href="./src/reset.css" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+  </head>
+  <body>
+    <div id="app"></div>
+    <main>
+      <article class="timer">
+        <h1><img src="/weniv logo.png" alt="weniv logo" class="logo" /></h1>
+        <div class="timer-display">
+          <h2 class="title">TIMER</h2>
+          <img src="/line.png" alt="" class="line" />
+          <div class="time">
+            <div>
+              <div class="time_title">HRS</div>
+              <input class="input_box hrs" value="00" />
+            </div>
+            <img src="dot.png" alt="" />
+            <div>
+              <div class="time_title">MIN</div>
+              <input class="input_box min" value="00" />
+            </div>
+            <img src="dot.png" alt="" />
+            <div>
+              <div class="time_title">SEC</div>
+              <input class="input_box sec" value="00" />
+            </div>
+          </div>
+          <div class="button_group">
+            <div>
+              <button class="button start">
+                <img src="icon-start-disabled.png"></img>
+                <p>START</p>
+              </button>
+            </div>
+            <div>
+              <button class="button reset">
+                <img src="icon-reset-disabled.png"></img>
+                <p>RESET</p>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p>ⓒ WENIV Corp.</p>
+      </article>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
